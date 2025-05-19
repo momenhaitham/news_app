@@ -1,0 +1,21 @@
+{
+  "language": "language",
+  "theme": "theme",
+  "arabic": "Arabic",
+  "english": "English",
+  "light": "Light",
+  "dark": "Dark",
+  "Go to Home": "Go to Home",
+  "Home": "Home",
+  " Good Morning": " Good Morning",
+  " Here is Some News For You": " Here is Some News For You",
+  "View All": "View All",
+  "Business": "business",
+  "Entertainment": "entertainment",
+  "General": "general",
+  "Health": "health",
+  "Science": "science",
+  "Sports": "sports",
+  "Technology": "technology"
+
+}
